@@ -4,7 +4,7 @@ Ein deutschsprachiger, offline-fähiger Browser-Shooter mit Three.js – jetzt a
 
 ## Spielen
 
-**https://volvic138.github.io/sektor-09/**
+**https://volvic138.github.io/sektor09/** (kurz) · alternative Adresse: https://volvic138.github.io/sektor-09/
 
 Keine Installation nötig. Einfach die URL öffnen und „MISSION STARTEN" klicken.
 
