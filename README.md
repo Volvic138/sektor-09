@@ -36,3 +36,9 @@ Keine Installation nötig. Einfach die URL öffnen und „MISSION STARTEN" klick
 Statische Website – alle Texturen, Modelle und Sounds sind direkt in den JavaScript-Dateien eingebettet. Es werden keine externen Dienste geladen. Die Seite läuft daher auch ohne Internetverbindung, sofern sie einmal geladen wurde.
 
 Quellcode: `Sektor.html`, `sektor-*.js` (Three.js r160 lokal).
+
+## Screenshots
+
+![SEKTOR 09 – PHALANX im Studio-Turntable](Sektor-09-Screenshot.jpg)
+
+Weitere Ansichten: `Sektor-Pistole-Original.jpg`, `Sektor-Pistole-MKII.jpg`, `Sektor-Phalanx-Scatter.jpg`, `Sektor-Stalker.jpg`.
